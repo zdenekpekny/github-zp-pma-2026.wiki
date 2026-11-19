@@ -1,5 +1,3 @@
-# Barevné rozlišení kalendářových událostí dle přiřazené barvy klienta v Android aplikaci
-
 ## Co tutoriál obsahuje?
 Zaměříme se na vytvoření jednoduchého kalendáře do mobilní Android aplikace. V tomto kalendáři v rámci aplikace budou jednotlivé záznamy roztřízeny barevně dle klienta, pod kterého konkrétní záznam spadá.
 
