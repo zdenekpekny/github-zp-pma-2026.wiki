@@ -1,0 +1,1 @@
+# Datové třídy v Kotlinu
