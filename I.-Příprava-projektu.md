@@ -1,7 +1,7 @@
 Jako první věc si popíšeme přípravu vývojového prostředí a vytvoříme nový Android Studio projekt. Budeme používat programovací jazyk Kotlin a framework Jetpack Compose, který umožňuje vytvářet uživatelské rozhraní přímo pomocí Kotlin kódu.
 
 ## Android Studio
-_Pokud Android Studion ještě nemáme, stáhnete ho z [oficiálních stránek](https://developer.android.com/studio)._
+_Android Studion lze stáhnout z [oficiálních stránek](https://developer.android.com/studio)._
 
 Po spuštění Android Studia vytvoříme nový projekt kliknutím na **New Project**, vybereme možnost **Phone and Tablet - Empty Activity** a klikneme na **Next**.
 
