@@ -12,4 +12,6 @@ V levém panelu si najdeme soubor `App\kotlin+java\com.example.colorCalendar` a 
 Do tohoto balíčku budeme ukládat jednotlivé datové třídy.
 
 ## Datový model klienta
-Klikneme pravým tlačítkem na vytvořený balíček `model` a vybereme **New -> Kotlin Class/File -> Class** a pojmenujeme ho _Clients_.
+Klikneme pravým tlačítkem na vytvořený balíček `model` a vybereme **New -> Kotlin Class/File -> Class** a pojmenujeme ho _Clients_. 
+
+2.3
